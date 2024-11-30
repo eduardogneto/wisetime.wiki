@@ -47,3 +47,72 @@ O sistema utiliza o banco de dados PostgreSQL para gerenciar e armazenar dados p
 # Diagrama de Modelo de Persistência (utilizado DER)
 
 ![ER](https://github.com/user-attachments/assets/df962d95-625c-45ed-b219-89033755eda6)
+
+# Requisitos do sistema
+
+## Requisitos funcionais (RF)
+
+[RF01] Registro de Ponto:
+
+Os funcionários devem poder registrar as batidas de forma intuitiva e simplificada através da interface do WiseTime.
+Prioridade: Alta.
+
+[RF02] Mostrar Saldo de Horas:
+
+O sistema mostra o saldo de horas total, do ultimo período e do período atual do usuário.
+Prioridade: Alta.
+
+[RF03] Validar Usuário Admin e Comum:
+
+O sistema valida o login de usuário administrador, coordenador, ou usuário convencional.
+Prioridade: Alta.
+
+[RF04] Processamento de Solicitações de Atestados:
+
+O WiseTime deve possibilitar o processamento de solicitações de atestados pelos funcionários de forma transparente, registrando adequadamente as horas relacionadas.
+Prioridade: Baixa.
+
+[RF05] Adição Manual de Pontos:
+
+Os coordenadores devem ter a capacidade de aprovar pontos de entrada e saída dos funcionários quando necessário, garantindo transparência e rastreabilidade.
+Prioridade: Baixa.
+
+[RF06] Cadastrar Novo Funcionário:
+
+Possibilidade do usuário administrador cadastrar um usuário.
+Prioridade: Alta.
+
+[RF07] Mostrar Relatório de Saldo de Horas:
+
+O sistema mostra todo o relatório de horas dos funcionários.
+Prioridade: Média.
+
+[RF08] Mostrar Solicitações de Atestado:
+
+O sistema mostra todas as solicitações em aberto de atestado, dando possibilidade de aprovar ou reprovar.
+Prioridade: Baixa.
+
+[RF09] Mostrar Solicitações de Alteração de Ponto:
+
+O sistema mostra todas as solicitações de adição de ponto, podendo aprovar, ou reprovar.
+Prioridade: Baixa.
+
+## Requisitos não funcionais (RNF)
+
+[RNF01] Interface Intuitiva e Simplificada:
+
+A interface do WiseTime deve ser intuitiva e simplificada, garantindo que os funcionários possam registrar seu ponto facilmente, sem a necessidade de treinamento extensivo.
+
+[RNF02] Segurança:
+
+O sistema deve garantir a segurança dos dados dos funcionários, implementando medidas robustas de proteção e criptografia.
+
+[RNF03] Desempenho e Escalabilidade:
+
+O sistema deve ser capaz de lidar com um grande volume de registros de ponto e usuários simultâneos, mantendo um desempenho rápido e eficiente.
+
+[RNF04] Disponibilidade:
+
+O WiseTime deve estar disponível de forma confiável, com um tempo de inatividade mínimo para garantir que os funcionários possam registrar seus pontos a qualquer momento necessário.
+
+
