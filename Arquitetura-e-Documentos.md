@@ -28,7 +28,7 @@ Sistema de controle de tempo que automatiza processos, permite aprovações áge
 
 ### 1. Usuário:
 
-O usuário interage com o sistema WiseTime por meio de uma interface gráfica intuitiva. Ele pode registrar batidas de ponto, consultar seu histórico de horas e enviar solicitações relacionadas, como ajustes de ponto ou justificativas.
+O usuário interage com o sistema WiseTime por meio de uma interface gráfica intuitiva.
 
 ### 2. Container:
 
