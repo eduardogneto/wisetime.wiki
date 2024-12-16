@@ -58,19 +58,19 @@ O sistema utiliza o banco de dados PostgreSQL para gerenciar e armazenar dados p
 
 # Próximos passos
 
-## Mais autonomia para o coordenador​
+### Mais autonomia para o coordenador​
 
-## Adição de níveis de gestor, variando quantas organizações e times um administrador pode adicionar, o quanto de autonomia ele vai ter.​
+### Adição de níveis de gestor, variando quantas organizações e times um administrador pode adicionar, o quanto de autonomia ele vai ter.​
 
-## Integração com outras plataformas de gestão de horas.​
+### Integração com outras plataformas de gestão de horas.​
 
-## Exportação e Importação de dados via Excel ou CSV​
+### Exportação e Importação de dados via Excel ou CSV​
 
-## Repensar o cálculo de horas dos usuários ser diário.​
+### Repensar o cálculo de horas dos usuários ser diário.​
 
-## Cerca digital para perimetro
+### Cerca digital para perímetro.
 
-## Salvar log em API (AWS CloudWatch) ou Prometheus.
+### Salvar log em API (AWS CloudWatch) ou Prometheus.
 
 
 # Diagrama de Modelo de Persistência (utilizado DER)
