@@ -46,15 +46,16 @@ O sistema utiliza o banco de dados PostgreSQL para gerenciar e armazenar dados p
 
 ## Administrador
 
-![caso de uso administrador drawio (1)](https://github.com/user-attachments/assets/c7df48d7-431a-4f1d-8bb1-f97c93ac7f1c)
+![caso de uso administrador drawio (1)](https://github.com/user-attachments/assets/695d2bf0-6cd1-46e5-b3cb-436ce5eefba1)
 
 ## Coordenador
 
-![diagrama_coordenador drawio](https://github.com/user-attachments/assets/e74247bd-9bbc-4cb5-96fa-a267c3854d70)
+![diagrama_coordenador drawio](https://github.com/user-attachments/assets/767ada3b-6f0f-4c0a-af12-d976a100e556)
 
 ## Funcionário
 
-![caso de uso funcionario drawio](https://github.com/user-attachments/assets/a7d7d5a7-1a91-417e-8e34-29079bfc47a0)
+![caso de uso funcionario drawio](https://github.com/user-attachments/assets/ce06254f-375d-4e08-ae10-ed7504ec2612)
+
 
 
 # Diagrama de Modelo de Persistência (utilizado DER)
