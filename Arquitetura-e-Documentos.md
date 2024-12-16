@@ -56,6 +56,21 @@ O sistema utiliza o banco de dados PostgreSQL para gerenciar e armazenar dados p
 
 ![caso de uso funcionario drawio](https://github.com/user-attachments/assets/ce06254f-375d-4e08-ae10-ed7504ec2612)
 
+# Próximos passos
+
+## Mais autonomia para o coordenador​
+
+## Adição de níveis de gestor, variando quantas organizações e times um administrador pode adicionar, o quanto de autonomia ele vai ter.​
+
+## Integração com outras plataformas de gestão de horas.​
+
+## Exportação e Importação de dados via Excel ou CSV​
+
+## Repensar o cálculo de horas dos usuários ser diário.​
+
+## Cerca digital para perimetro
+
+## Salvar log em API (AWS CloudWatch) ou Prometheus.
 
 
 # Diagrama de Modelo de Persistência (utilizado DER)
